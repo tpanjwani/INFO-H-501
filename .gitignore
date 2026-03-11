@@ -1,0 +1,8 @@
+# Large dataset zips
+MachineLearning/ML0_Introduction/CIFAR10.zip
+MachineLearning/ML_AugustExam/CIFAR10_v2.zip
+ImageAnalysis/*.zip
+Notes.zip
+
+# macOS
+.DS_Store
